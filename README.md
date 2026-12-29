@@ -2,7 +2,7 @@
 
 歴史を俯瞰し、これからの「考える仕事」を考える日本語の学習サイト。
 
-公開URL: https://consulting-history.hiluco.workers.dev
+公開URL: https://consulting-history.hiluco.jp
 運営: 株式会社HILUCO
 
 ## サイト
@@ -40,7 +40,7 @@ npx wrangler deploy --dry-run
 
 ## Cloudflare Workers
 
-HILUCOアカウントIDとWorker名は `wrangler.jsonc` に固定しています。Workers Static Assetsで配信し、データベースや外部AI APIは使いません。アカウントIDは秘密情報ではありません。
+Embodied EutopiaアカウントIDとWorker名は `wrangler.jsonc` に固定しています。Workers Static Assetsで配信し、データベースや外部AI APIは使いません。アカウントIDは秘密情報ではありません。
 
 ```sh
 npx wrangler whoami
@@ -55,7 +55,7 @@ npm run deploy
 
 Cloudflare Workers Buildsの連携には、Cloudflare側で別途接続が必要です。Wranglerの通常OAuth権限だけではBuilds APIを操作できません。接続先と設定は次のとおりです。
 
-1. HILUCOのWorkers & Pagesで `consulting-history` を開く。
+1. Embodied EutopiaのWorkers & Pagesで `consulting-history` を開く。
 2. Settings → Builds → Connect からGitHubを接続する。
 3. `yuto-tashiro/consulting-history`、本番ブランチ `main` を選ぶ。
 4. ルート `/`、ビルド `npm run build && npm run check`、デプロイ `npx wrangler deploy` を設定する。

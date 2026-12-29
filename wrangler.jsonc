@@ -1,12 +1,12 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "consulting-history",
-  "account_id": "1b7501794d4009b3fbb8f3de1be99d41",
+  "account_id": "8a5b698ae4fb727ecc4051e0e45d9624",
   "compatibility_date": "2026-09-22",
   "workers_dev": true,
   "routes": [
     {
-      "pattern": "consulting.history.hiluco.net",
+      "pattern": "consulting-history.hiluco.jp",
       "custom_domain": true
     }
   ],
